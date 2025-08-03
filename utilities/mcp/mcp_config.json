@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "terminal_server": {
+      "command": "/home/fudo/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/home/fudo/repos/a2a_mcp/mcp/server/terminal_server",
+        "run",
+        "terminal_server.py"
+      ]
+    },
+    "arithmetic_server": {
+      "command": "streamable_http",
+      "args": [
+        "http://localhost:3000/mcp/"
+      ]
+    }
+  }
+}

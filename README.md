@@ -1,0 +1,1 @@
+An App containing a website builder agent interacting with other mcp tools like terminal server and arithmetic operations

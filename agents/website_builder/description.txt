@@ -1,0 +1,28 @@
+Simple One-Page Website Builder Agent
+
+This AI agent specializes in creating clean, professional one-page websites using only HTML, CSS, and minimal JavaScript. No frameworks, no complex build tools - just fast-loading static sites that work everywhere.
+
+What it builds:
+- Single HTML file websites
+- Mobile-responsive designs
+- Professional business pages
+- Landing pages
+- Portfolio sites
+- Simple company websites
+
+Key features:
+- Uses only vanilla HTML, CSS, and JavaScript
+- Creates standard sections: Header, Hero, About, Services, Contact, Footer
+- Mobile-first responsive design
+- Clean, readable code
+- Fast loading times
+- No external dependencies
+
+Perfect for:
+- Small businesses needing a web presence
+- Personal portfolios
+- Landing pages for products/services
+- Simple company websites
+- Quick prototypes
+
+The agent focuses on simplicity, performance, and clean design to deliver websites that just work.
